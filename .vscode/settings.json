@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "game design project.slnx"
+    "dotnet.defaultSolution": "Game Design.slnx"
 }
